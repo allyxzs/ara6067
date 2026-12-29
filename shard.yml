@@ -1,0 +1,10 @@
+name: ara6067
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Schools & Courses Organizer — Registry of enrollments and school deadlines (ARA 6067, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6067:
+    main: src/main.cr
