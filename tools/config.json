@@ -1,0 +1,33 @@
+{
+ "n": 6067,
+ "name": "Neighborhood Schools & Courses Organizer",
+ "function": "Registry of enrollments and school deadlines",
+ "palette": "#f59e0b",
+ "layout": "deadline",
+ "port": 60670,
+ "defaults": [
+  30.0,
+  9.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  21.0,
+  3.0,
+  23.0,
+  30.0
+ ],
+ "inputs": [
+  "Enrollments and school deadlines to track",
+  "Already confirmed",
+  "Deadlines handled per week",
+  "Weeks until enrollment closes"
+ ],
+ "outputs": [
+  "Deadlines still open",
+  "Needed per week",
+  "Projected confirmed",
+  "Enrollment progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"28\" width=\"72\" height=\"68\" rx=\"10\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"6\"/><path d=\"M24 50 h72 M42 18 v18 M78 18 v18\" stroke=\"#f59e0b\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M42 74 l12 12 l24-26\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
